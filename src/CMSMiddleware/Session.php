@@ -28,6 +28,11 @@ class Session
         @session_start();
 
         $_SESSION[$key] = $value;
+        // Änderung sofort persistieren (Write-Through): der Redis-Session-Handler
+        // schreibt sonst erst am Skriptende; parallele Requests ohne Session-Locking
+        // können den neuen Stand dann mit ihrem veralteten überschreiben (Lost Update).
+        // Ein folgender set()/delete()/clear() öffnet die Session automatisch erneut.
+        @session_write_close();
         return $this;
     }
 
@@ -35,6 +40,7 @@ class Session
     {
         @session_start();
         if (isset($_SESSION[$key])) unset($_SESSION[$key]);
+        @session_write_close();
         return $this;
     }
 
@@ -42,6 +48,7 @@ class Session
     {
         @session_start();
         $_SESSION = [];
+        @session_write_close();
         return $this;
     }
 

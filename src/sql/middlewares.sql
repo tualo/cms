@@ -8,5 +8,6 @@ values
 ( '\\Tualo\\Office\\CMS\\CMSMiddleware\\CSRFToken' ),
 ( '\\Tualo\\Office\\CMS\\CMSMiddleware\\CSRFCheck' ),
 ( '\\Tualo\\Office\\CMS\\CMSMiddleware\\CIDR' ),
-( '\\Tualo\\Office\\PUG\\CMSMiddleware\\PUG' )
+( '\\Tualo\\Office\\PUG\\CMSMiddleware\\PUG' ),
+( '\\Tualo\\Office\\CMS\\CMSMiddleware\\UserData' )
 ;
