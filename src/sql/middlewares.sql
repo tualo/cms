@@ -9,5 +9,6 @@ values
 ( '\\Tualo\\Office\\CMS\\CMSMiddleware\\CSRFCheck' ),
 ( '\\Tualo\\Office\\CMS\\CMSMiddleware\\CIDR' ),
 ( '\\Tualo\\Office\\PUG\\CMSMiddleware\\PUG' ),
-( '\\Tualo\\Office\\CMS\\CMSMiddleware\\UserData' )
+( '\\Tualo\\Office\\CMS\\CMSMiddleware\\UserData' ),
+( '\\Tualo\\Office\\CMS\\CMSMiddleware\\Relocate' )
 ;
